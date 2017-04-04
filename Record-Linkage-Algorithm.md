@@ -1,5 +1,3 @@
-# Record Linkage Algorithm
-
 **Basic Idea:** Get top 3 matches above a threshold similarity score for each author URI.
 
 **Attributes Used:** Author Birth Year, Author Name.
