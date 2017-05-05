@@ -22,6 +22,21 @@ Consider all author pairs (Ax, Ay)
 * Threshold Cut-off T1 = 0.8
 * Threshold Cut-off T2 = 0.9
 
+## Hybrid Jaccard Configuration ##
+```
+{
+    "method_type":
+    {
+        "type": "hybrid_jaccard",
+        "partial_method": "jaro",
+        "parameters":
+        {
+            "threshold": "0.67"
+        }
+    }
+}
+```
+
 ## **References:**
 1. https://en.wikipedia.org/wiki/N-gram
 2. https://pypi.python.org/pypi/hybridJaccard/0.0.3 (https://github.com/american-art/linking/tree/master/HybridJaccard)
